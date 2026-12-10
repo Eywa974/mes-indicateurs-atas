@@ -31,7 +31,7 @@ Version actuelle : **1.2.10**. Dans les paramètres, groupe **Vierges**, le cham
 
 Cliquez sur le bouton ci-dessous pour accéder à la **dernière version disponible** (sélectionnez toujours la release située tout en haut de la page, puis téléchargez le fichier `.dll` dans la section **Assets**) :
 
-👉 **[Télécharger la dernière version de VolProf Daily](https://github.com/Eywa974/mes-indicateurs-atas/releases?q=VolProf)**
+👉 **[Télécharger la dernière version de VolProf Daily](https://github.com/Eywa974/mes-indicateurs-atas/releases?q=VolProfDaily)**
 
 Deux fichiers, un par plateforme. Chacun contient l'indicateur et son esclave.
 
