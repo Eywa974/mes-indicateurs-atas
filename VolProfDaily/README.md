@@ -49,7 +49,7 @@ Deux fichiers, un par plateforme. Chacun contient l'indicateur et son esclave.
    * **ATAS Classic :** `Documents\ATAS\Indicators` (ou `%AppData%\ATAS\Indicators`)
    * **ATAS X :** `Documents\ATAS X\Indicators` (ou `%AppData%\ATAS X\Indicators`)
 4. S'il reste un ancien `VolProfDaily.dll` sans suffixe dans ce dossier, retirez-le. ATAS charge chaque DLL du dossier, et les deux copies s'afficheraient ensemble.
-5. Relancez **ATAS**, ouvrez un graphique, faites un clic droit ➡️ **Indicators** et recherchez **VolProf Daily**. Le champ **Version** doit afficher `1.2.10_Classic` ou `1.2.10_AtasX`.
+5. Relancez **ATAS**, ouvrez un graphique, faites un clic droit ➡️ **Indicators** et recherchez **VolProf Daily**. 
 
 ### 2. Mettre à jour l'indicateur
 1. Fermez **ATAS**.
