@@ -2,8 +2,6 @@
 
 > **VolProf Daily** est un indicateur personnalisé pour la plateforme de trading ATAS. Il dessine le profil de volume de chaque séance, permet de fusionner des jours, et trace les niveaux vierges VAH, POC et VAL.
 
-Version actuelle : **1.2.10**. Dans les paramètres, groupe **Vierges**, le champ **Version** affiche `1.2.10_Classic` ou `1.2.10_AtasX`.
-
 ---
 
 ## ✨ Fonctionnalités principales
