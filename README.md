@@ -4,6 +4,14 @@ Bienvenue sur ma vitrine de téléchargement d'indicateurs personnalisés pour l
 Tous les outils proposés ici sont optimisés pour fonctionner à la fois sur **ATAS Classic** et **ATAS X**.
 
 ---
+> [!TIP]
+> **🔔 Être averti des mises à jour :**
+> Pour recevoir automatiquement un e-mail dès qu'une nouvelle version d'un indicateur est publiée :
+> 1. Connectez-vous à votre compte GitHub.
+> 2. Cliquez sur le bouton **Watch** (icône d'œil 👁️ en haut à droite de cette page).
+> 3. Sélectionnez **Custom** ➡️ cochez uniquement **Releases** ➡️ cliquez sur **Apply**.
+
+---
 
 ## 🚀 Liste des Indicateurs Disponibles
 
